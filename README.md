@@ -1,16 +1,136 @@
-## Hi there 👋
+# Hello World, I'm Piyush Adokar! 👋
 
-<!--
-**piyushadokar88/piyushadokar88** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Salesforce Administrator | Salesforce Developer | Salesforce DevOps Enthusiast
 
-Here are some ideas to get you started:
+## 🌟 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Salesforce professional with hands-on experience in Salesforce Administration, Apex Development, Business Process Automation, Data Management, and CRM customization.
+
+Passionate about building scalable Salesforce solutions, automating business processes, and improving operational efficiency through declarative and programmatic development.
+
+Currently working as a Salesforce Administrator at Nyrabyte India Pvt. Ltd., Pune, while continuously enhancing my Salesforce Development and Integration skills.
+
+## 🚀 What I Do
+
+- Salesforce Administration and CRM Customization
+- Business Process Automation using Salesforce Flows
+- Apex Programming and Trigger Development
+- Salesforce Data Modeling and Security Management
+- Sales Cloud and Service Cloud Solutions
+- Data Migration and Management
+- Salesforce DevOps and Deployment
+
+## 💡 Core Expertise
+
+### Salesforce Development
+
+- Apex Classes and Triggers
+- Object-Oriented Programming (OOP)
+- SOQL and SOSL
+- Collections and DML Operations
+- Governor Limits and Bulkification
+
+### Salesforce Administration
+
+- Custom Objects and Fields
+- Profiles, Roles and Permission Sets
+- Organization-Wide Defaults and Sharing Rules
+- Record Types and Page Layouts
+- Validation Rules and Formula Fields
+- Lightning App Builder and Dynamic Forms
+- Reports and Dashboards
+
+### Salesforce Automation
+
+- Screen Flows
+- Record-Triggered Flows
+- Scheduled-Triggered Flows
+- Autolaunched Flows
+- Approval Processes
+- Assignment Rules
+
+### Data Management
+
+- Salesforce Data Loader
+- Data Import Wizard
+- Data Migration
+- Data Modeling and Relationships
+
+### Salesforce DevOps & Development Tools
+
+- Copado
+- Gearset
+- Git and GitHub
+- Visual Studio Code
+- Salesforce CLI
+
+## 💼 Salesforce Projects
+
+### 🚗 Piaggio Dealer Management System (DMS)
+
+A Salesforce-based automobile dealership management solution designed to streamline vehicle inventory, purchasing, sales, and after-sales service operations.
+
+**Key Modules:**
+
+- Customer and Supplier Management
+- Product and Vehicle Inventory
+- Purchase Invoice Management
+- Sales Quote Management
+- Sales Invoice Management
+- Job Card and Service Management
+- GST Calculation
+- Business Process Automation
+
+**Technologies:** Salesforce Administration | Flows | Custom Metadata | Formula Fields | Dynamic Forms | Data Loader
+
+### 🎓 CloudGyani – EdTech CRM
+
+A Salesforce Sales Cloud solution designed to manage educational training programs, customer relationships, and end-to-end sales processes.
+
+**Key Features:**
+
+- Lead Management and Lead Scoring
+- Automated Lead Assignment
+- Account and Contact Management
+- Opportunity Management
+- Products and Price Books
+- Sales Process Automation
+- Reports and Dashboards
+
+**Technologies:** Sales Cloud | Salesforce Flows | Validation Rules | Assignment Rules | Reports and Dashboards
+
+## 🔬 Personal Projects & Learning
+
+- Apex Programming Practice
+- Apex Trigger Scenarios
+- SOQL and SOSL Practice
+- Salesforce Flow Use Cases
+- Object-Oriented Programming in Apex
+- Salesforce DevOps
+- Exploring Lightning Web Components and API Integrations
+
+## 🏆 Certifications
+
+- Salesforce Certified Administrator
+- Copado AI Certified
+
+## 🎓 Education
+
+**Bachelor of Technology – Electronics Engineering**
+
+Yeshwantrao Chavan College of Engineering, Nagpur
+
+2020–2024 | CGPA: 7.92/10
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with Salesforce professionals, collaborating on innovative CRM solutions, and exploring new opportunities within the Salesforce ecosystem.
+
+- LinkedIn
+- Trailblazer Profile
+- Email
+- GitHub
+
+---
+
+*Building scalable Salesforce solutions through automation, development, and continuous learning.*
