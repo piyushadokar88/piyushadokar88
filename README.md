@@ -1,7 +1,7 @@
 ![Salesforce Banner](./Banner.png)
 # Hello World, I'm Piyush Adokar! 👋
 
-### Salesforce Administrator | Salesforce Developer | Salesforce DevOps Enthusiast
+### Salesforce Administrator | Salesforce Developer 
 
 ## 🌟 About Me
 
