@@ -136,7 +136,7 @@ I'm passionate about Salesforce development, business process automation, CRM so
   <img src="https://skillicons.dev/icons?i=gmail" width="40" alt="Gmail"/>
 </a>
 <a href="https://www.salesforce.com/trailblazer/piyushadokar">
-  <img src="./Trailhead.png" width="40" alt="Trailhead"/>
+  <img src="https://github.com/khushal-ganani/khushal-ganani/assets/152521234/664d5190-d417-4818-a9af-056305be43c4" width="40" alt="Trailhead"/>
 </a>
 ---
 
