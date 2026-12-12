@@ -125,12 +125,19 @@ Yeshwantrao Chavan College of Engineering, Nagpur
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with Salesforce professionals, collaborating on innovative CRM solutions, and exploring new opportunities within the Salesforce ecosystem.
+I'm passionate about Salesforce development, business process automation, CRM solutions and continuous learning. I'm always open to connecting with Salesforce professionals, collaborating on projects and exploring new opportunities.
 
-- LinkedIn
-- Trailblazer Profile
-- Email
-- GitHub
+**Let's build something amazing together!**
+
+<a href="https://www.linkedin.com/in/piyush-adokar/">
+  <img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn"/>
+</a>
+<a href="mailto:piyushadokar26@gmail.com">
+  <img src="https://skillicons.dev/icons?i=gmail" width="40" alt="Gmail"/>
+</a>
+<a href="https://www.salesforce.com/trailblazer/piyushadokar">
+  <img src="https://cdn.simpleicons.org/salesforce/00A1E0" width="45" alt="Trailhead"/>
+</a>
 
 ---
 
