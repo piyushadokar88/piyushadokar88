@@ -136,9 +136,8 @@ I'm passionate about Salesforce development, business process automation, CRM so
   <img src="https://skillicons.dev/icons?i=gmail" width="40" alt="Gmail"/>
 </a>
 <a href="https://www.salesforce.com/trailblazer/piyushadokar">
-  <img src="https://img.shields.io/badge/Trailhead-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" alt="Trailhead"/>
+  <img src="./Trailhead.png" width="40" alt="Trailhead"/>
 </a>
-
 ---
 
 *Building scalable Salesforce solutions through automation, development, and continuous learning.*
